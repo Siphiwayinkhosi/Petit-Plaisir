@@ -258,37 +258,7 @@ const About = () => {
         </div>
       </section>
 
-      {/* Awards & Recognition */}
-      <section className="py-20">
-        <div className="max-w-4xl mx-auto text-center px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-          >
-            <h2 className="text-4xl font-serif font-bold text-gradient-luxury mb-8">
-              Auszeichnungen & Anerkennung
-            </h2>
-            <div className="grid md:grid-cols-3 gap-8">
-              <div className="p-6">
-                <div className="text-2xl font-bold text-primary mb-2">2023</div>
-                <h3 className="font-semibold mb-2">Berlin Food Excellence Award</h3>
-                <p className="text-sm text-muted-foreground">Hervorragender Catering-Service</p>
-              </div>
-              <div className="p-6">
-                <div className="text-2xl font-bold text-primary mb-2">2022</div>
-                <h3 className="font-semibold mb-2">Anerkennung lokaler Unternehmen</h3>
-                <p className="text-sm text-muted-foreground">Auszeichnung für nachhaltige Praktiken</p>
-              </div>
-              <div className="p-6">
-                <div className="text-2xl font-bold text-primary mb-2">2021</div>
-                <h3 className="font-semibold mb-2">Startup des Jahres</h3>
-                <p className="text-sm text-muted-foreground">Berlin Culinary Awards</p>
-              </div>
-            </div>
-          </motion.div>
-        </div>
-      </section>
+    
     </div>
   );
 };

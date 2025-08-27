@@ -37,19 +37,21 @@ const HeroSection = () => {
         >
           <span className="block">Petit Plaisir</span>
           <span className="block text-3xl md:text-4xl font-light text-primary-light mt-2">
-            Luxus Meal Boxen, mit Liebe geliefert
+            Luxus Meal Boxen
           </span>
         </motion.h1>
 
         <motion.p
-          initial={{ opacity: 0, y: 50 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.6 }}
-          className="text-lg md:text-xl text-white/80 mb-10 max-w-4xl mx-auto leading-relaxed"
-        >
-          Handgemachte Gourmet-Erlebnisse für besondere Anlässe und Firmenevents.
-          Jede Box erzählt eine Geschichte kulinarischer Exzellenz, mit Leidenschaft in Berlin kreiert.
-        </motion.p>
+  initial={{ opacity: 0, y: 50 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.8, delay: 0.6 }}
+  className="text-lg md:text-xl text-white/90 mb-10 max-w-4xl mx-auto leading-relaxed 
+             bg-black/40 backdrop-blur-sm rounded-lg px-6 py-4"
+>
+  Handgemachte Gourmet-Erlebnisse für besondere Anlässe und Firmenevents.<br/>
+  Jede Box erzählt eine Geschichte kulinarischer Exzellenz, mit Leidenschaft in Berlin kreiert.
+</motion.p>
+
 
         <motion.div
           initial={{ opacity: 0, y: 50 }}
@@ -70,7 +72,7 @@ const HeroSection = () => {
           <Button 
             size="lg"
             variant="outline"
-            className="border-primary/40 text-primary hover:bg-primary/10 backdrop-blur-sm transition-luxury font-medium text-lg px-10 py-4 h-auto bg-transparent"
+            className="border-primary/40 text-white hover:bg-primary/10 backdrop-blur-sm transition-luxury font-medium text-lg px-10 py-4 h-auto bg-transparent"
             asChild
           >
             <Link to="/gallery">Speisekarte ansehen</Link>

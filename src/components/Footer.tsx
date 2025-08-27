@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { MapPin, Phone, Mail, Instagram, Facebook, Heart } from 'lucide-react';
+import { MapPin, Phone, Mail, Instagram, Facebook, ShoppingBag } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const Footer = () => {
@@ -34,7 +34,7 @@ const Footer = () => {
           >
             <div className="flex items-center space-x-3 mb-6">
               <div className="w-10 h-10 bg-gradient-luxury rounded-full flex items-center justify-center">
-                <Heart className="w-5 h-5 text-secondary" />
+                <ShoppingBag className="w-5 h-5 text-black" /> {/* Matching navbar logo */}
               </div>
               <div>
                 <h3 className="text-xl font-serif font-bold text-gradient-luxury">
@@ -153,3 +153,4 @@ const Footer = () => {
 };
 
 export default Footer;
+

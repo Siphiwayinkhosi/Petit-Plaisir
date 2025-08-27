@@ -10,12 +10,11 @@ const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const location = useLocation();
   const { itemCount, toggleCart } = useCart();
+  
+  const isHomePage = location.pathname === '/';
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
-    };
-    
+    const handleScroll = () => setIsScrolled(window.scrollY > 50);
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
@@ -28,35 +27,38 @@ const Navigation = () => {
     { path: '/contact', label: 'Kontakt' },
   ];
 
+  const getTextColorClass = (isActive = false) => {
+    if (isScrolled) return isActive ? 'text-gold' : 'text-gold/90';
+    if (isHomePage) return isActive ? 'text-primary' : 'text-white/90';
+    return isActive ? 'text-primary' : 'text-foreground/90';
+  };
+
   return (
     <motion.nav
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       className={`fixed top-0 left-0 right-0 z-50 transition-luxury ${
-        isScrolled ? 'backdrop-blur-md bg-background/70 shadow-elegant' : 'bg-transparent'
+        isScrolled 
+          ? 'backdrop-blur-md bg-background/70 shadow-elegant' 
+          : isHomePage 
+            ? 'bg-transparent' 
+            : 'backdrop-blur-md bg-background/70'
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
-          <Link 
-            to="/" 
-            className="flex items-center space-x-3 group"
-          >
+          <Link to="/" className="flex items-center space-x-3 group">
             <div className="w-10 h-10 bg-gradient-luxury rounded-full flex items-center justify-center">
-              <ShoppingBag className="w-5 h-5 text-secondary" />
+              <ShoppingBag className="w-5 h-5 text-black" /> {/* Logo icon black */}
             </div>
             <div>
               <h1 className={`text-2xl font-serif font-bold transition-colors ${
-                isScrolled ? 'text-gold' : 'text-gradient-luxury'
-              }`}>
-                Petit Plaisir
-              </h1>
+                isScrolled || !isHomePage ? 'text-gold' : 'text-gradient-luxury'
+              }`}>Petit Plaisir</h1>
               <p className={`text-xs transition-colors ${
-                isScrolled ? 'text-gold/80' : 'text-muted-foreground'
-              } -mt-1`}>
-                Luxus Meal Boxen
-              </p>
+                isScrolled || !isHomePage ? 'text-gold/80' : 'text-white'
+              } -mt-1`}>Luxus Meal Boxen</p>
             </div>
           </Link>
 
@@ -66,18 +68,14 @@ const Navigation = () => {
               <Link
                 key={item.path}
                 to={item.path}
-                className={`relative text-sm font-medium transition-luxury ${
-                  location.pathname === item.path
-                    ? isScrolled ? 'text-gold' : 'text-primary'
-                    : isScrolled ? 'text-gold/90' : 'text-white/90'
-                } hover:text-gold`}
+                className={`relative text-sm font-medium transition-luxury hover:text-gold ${getTextColorClass(location.pathname === item.path)}`}
               >
                 {item.label}
                 {location.pathname === item.path && (
                   <motion.div
                     layoutId="activeTab"
                     className={`absolute -bottom-2 left-0 right-0 h-0.5 ${
-                      isScrolled ? 'bg-gold' : 'bg-gradient-luxury'
+                      isScrolled || !isHomePage ? 'bg-gold' : 'bg-gradient-luxury'
                     }`}
                   />
                 )}
@@ -91,30 +89,24 @@ const Navigation = () => {
               variant="ghost"
               size="icon"
               onClick={toggleCart}
-              className={`relative hover:bg-accent transition-luxury ${
-                isScrolled ? 'text-gold hover:text-gold/80' : 'hover:text-accent-foreground'
-              }`}
+              className="relative !hover:bg-transparent transition-none"
             >
-              <ShoppingBag className="w-5 h-5" />
+              <ShoppingBag className="w-5 h-5" stroke="gold" /> {/* Always gold, no hover */}
               {itemCount > 0 && (
                 <motion.span
                   initial={{ scale: 0 }}
                   animate={{ scale: 1 }}
-                  className={`absolute -top-2 -right-2 text-xs font-bold rounded-full h-5 w-5 flex items-center justify-center ${
-                    isScrolled 
-                      ? 'bg-gold text-black' 
-                      : 'bg-gradient-luxury text-secondary'
-                  }`}
+                  className="absolute -top-2 -right-2 text-xs font-bold rounded-full h-5 w-5 flex items-center justify-center bg-gold text-black"
                 >
                   {itemCount > 99 ? '99+' : itemCount}
                 </motion.span>
               )}
             </Button>
-            
+
             <Button 
               variant="default"
               className={`font-medium transition-luxury ${
-                isScrolled 
+                isScrolled || !isHomePage
                   ? 'bg-gold text-black hover:bg-gold/90 hover:shadow-gold' 
                   : 'bg-gradient-luxury hover:shadow-luxury'
               }`}
@@ -130,33 +122,27 @@ const Navigation = () => {
               variant="ghost"
               size="icon"
               onClick={toggleCart}
-              className={`relative hover:bg-accent transition-luxury ${
-                isScrolled ? 'text-gold hover:text-gold/80' : 'hover:text-accent-foreground'
-              }`}
+              className="relative !hover:bg-transparent transition-none"
             >
-              <ShoppingBag className="w-5 h-5" />
+              <ShoppingBag className="w-5 h-5" stroke="gold" /> {/* Always gold, no hover */}
               {itemCount > 0 && (
                 <motion.span
                   initial={{ scale: 0 }}
                   animate={{ scale: 1 }}
-                  className={`absolute -top-2 -right-2 text-xs font-bold rounded-full h-5 w-5 flex items-center justify-center ${
-                    isScrolled 
-                      ? 'bg-gold text-black' 
-                      : 'bg-gradient-luxury text-secondary'
-                  }`}
+                  className="absolute -top-2 -right-2 text-xs font-bold rounded-full h-5 w-5 flex items-center justify-center bg-gold text-black"
                 >
                   {itemCount > 99 ? '99+' : itemCount}
                 </motion.span>
               )}
             </Button>
-            
+
             <Button
               variant="ghost"
               size="sm"
               onClick={() => setIsOpen(!isOpen)}
-              className={isScrolled ? 'text-gold' : ''}
+              className="!hover:bg-transparent transition-none"
             >
-              {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {isOpen ? <X className="w-6 h-6" stroke="gold" /> : <Menu className="w-6 h-6" stroke="gold" />} {/* Always gold, no hover */}
             </Button>
           </div>
         </div>
@@ -179,8 +165,8 @@ const Navigation = () => {
                   onClick={() => setIsOpen(false)}
                   className={`block text-base font-medium transition-luxury hover:text-gold ${
                     location.pathname === item.path
-                      ? isScrolled ? 'text-gold' : 'text-primary'
-                      : isScrolled ? 'text-gold/90' : 'text-foreground/80'
+                      ? isScrolled || !isHomePage ? 'text-gold' : 'text-primary'
+                      : isScrolled || !isHomePage ? 'text-gold/90' : 'text-foreground/80'
                   }`}
                 >
                   {item.label}
@@ -189,7 +175,7 @@ const Navigation = () => {
               <Button 
                 variant="default"
                 className={`w-full font-medium mt-4 transition-luxury ${
-                  isScrolled 
+                  isScrolled || !isHomePage
                     ? 'bg-gold text-black hover:bg-gold/90 hover:shadow-gold' 
                     : 'bg-gradient-luxury hover:shadow-luxury'
                 }`}

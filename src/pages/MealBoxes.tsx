@@ -7,10 +7,19 @@ import { Badge } from '@/components/ui/badge';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import QuantitySelector from '@/components/QuantitySelector';
 import { useCart } from '@/contexts/CartContext';
-import dish1 from '@/assets/dish-1.jpg';
-import dish2 from '@/assets/dish-2.jpg';
-import dish3 from '@/assets/dish-3.jpg';
-import dish4 from '@/assets/dish-4.jpg';
+import dish7 from '@/assets/dish-7.jpg';
+import dish8 from '@/assets/dish-8.jpg';
+import dish9 from '@/assets/dish-9.jpg';
+import dish10 from '@/assets/dish-10.jpg';
+import dish11 from '@/assets/dish-11.jpg';
+import dish12 from '@/assets/dish-12.jpg';
+import dish13 from '@/assets/dish-13.jpg';
+import dish14 from '@/assets/dish-14.jpg';
+import dish15 from '@/assets/dish-15.jpg';
+import dish16 from '@/assets/dish-16.jpg';
+import dish17 from '@/assets/dish-17.jpg';
+import dish22 from '@/assets/dish-22.jpg';
+
 
 const MealBoxes = () => {
   const { addItem } = useCart();
@@ -38,7 +47,7 @@ const MealBoxes = () => {
       servings: '2-4 Personen',
       price: 25,
       originalPrice: 35,
-      image: dish1,
+      image: dish7,
       description: 'Perfekt für romantische Abendessen und intime Zusammenkünfte mit handwerklichen Köstlichkeiten.',
       features: [
         '3 Handwerkliche Gerichte',
@@ -60,7 +69,7 @@ const MealBoxes = () => {
       servings: '4-8 Personen',
       price: 45,
       originalPrice: 60,
-      image: dish2,
+      image: dish8,
       description: 'Ideal für Familienfeiern und Firmenveranstaltungen mit Gourmet-Auswahl.',
       features: [
         '5 Gourmet-Gerichte',
@@ -83,7 +92,7 @@ const MealBoxes = () => {
       servings: '8-15 Personen',
       price: 65,
       originalPrice: 85,
-      image: dish3,
+      image: dish9,
       description: 'Ultimatives Luxus-Erlebnis für besondere Veranstaltungen und große Feiern.',
       features: [
         '8 Signature-Gerichte',
@@ -98,167 +107,167 @@ const MealBoxes = () => {
       popular: false,
       rating: 5.0,
       prepTime: '30 Min',
-      badges: ['Premium', 'Chef Special']
+      badges: ['Premium', 'Chef-Spezial']
     },
     {
       id: 'signature',
       name: 'Signature Box',
-      subtitle: 'Chef\'s Selection',
+      subtitle: 'Spezialität des Küchenchefs',
       size: 'Premium',
-      servings: '6-12 people',
+      servings: '6-12 Personen',
       price: 85,
       originalPrice: 120,
-      image: dish4,
-      description: 'Curated by our chef with the finest seasonal ingredients and wine pairings.',
+      image: dish10,
+      description: 'Von unserem Küchenchef mit den feinsten saisonalen Zutaten und passenden Weinen zusammengestellt.',
       features: [
-        '6 Chef signature dishes',
-        'Seasonal wine selection',
-        'Handwritten menu cards',
-        'Premium packaging',
-        'Exclusive recipes',
-        'Chef consultation call'
+        '6 Signature-Gerichte des Küchenchefs',
+        'Saisonale Weinauswahl',
+        'Handgeschriebene Menükarten',
+        'Hochwertige Verpackung',
+        'Exklusive Rezepte',
+        'Beratungsgespräch mit dem Küchenchef'
       ],
       popular: false,
       rating: 5.0,
       prepTime: '25 min',
-      badges: ['Chef Special', 'Limited']
+      badges: ['Chef-Spezial', 'Limitiert']
     },
     {
-      id: 'vegetarian',
-      name: 'Garden Box',
-      subtitle: 'Plant-Based Luxury',
-      size: 'Medium',
-      servings: '4-6 people',
-      price: 40,
-      originalPrice: 55,
-      image: dish1,
-      description: 'Sophisticated vegetarian cuisine featuring seasonal vegetables and plant proteins.',
-      features: [
-        '5 Vegetarian dishes',
-        'Organic vegetables',
-        'Plant-based proteins',
-        'Seasonal specialties',
-        'Nutritional information',
-        'Vegan options available'
-      ],
+   id: 'vegetarian',
+name: 'Garden Box',
+subtitle: 'Pflanzliche Gourmet-Küche',
+size: 'Medium',
+servings: '4-6 Personen',
+price: 40,
+originalPrice: 55,
+image: dish11,
+description: 'Raffinierte vegetarische Küche mit saisonalem Gemüse und pflanzlichen Proteinen.',
+features: [
+  '5 Vegetarische Gerichte',
+  'Bio-Gemüse',
+  'Pflanzliche Proteine',
+  'Saisonale Spezialitäten',
+  'Nährwertangaben',
+  'Vegane Optionen verfügbar'
+],
       popular: false,
       rating: 4.7,
       prepTime: '18 min',
       badges: ['Vegetarian', 'Organic']
     },
     {
-      id: 'seafood',
-      name: 'Ocean Box',
-      subtitle: 'Fresh from the Sea',
-      size: 'Medium',
-      servings: '4-6 people',
-      price: 55,
-      originalPrice: 75,
-      image: dish2,
-      description: 'Premium seafood selection featuring the finest catches and coastal flavors.',
-      features: [
-        '4 Seafood specialties',
-        'Fresh daily catch',
-        'Sustainable sourcing',
-        'Wine pairing suggestions',
-        'Preparation guide',
-        'Citrus accompaniments'
-      ],
+    id: 'seafood',
+name: 'Ocean Box',
+subtitle: 'Frisch aus dem Meer',
+size: 'Medium',
+servings: '4-6 Personen',
+price: 55,
+originalPrice: 75,
+image: dish12,
+description: 'Hochwertige Meeresfrüchte-Auswahl mit dem besten Fang und Küstenaromen.',
+features: [
+  '4 Fisch- und Meeresfrüchte-Spezialitäten',
+  'Täglich frischer Fang',
+  'Nachhaltige Herkunft',
+  'Weinempfehlungen',
+  'Zubereitungsanleitung',
+  'Zitrus-Beilagen'
+],
       popular: false,
       rating: 4.9,
       prepTime: '22 min',
       badges: ['Seafood', 'Sustainable']
     },
     {
-      id: 'brunch',
-      name: 'Brunch Box',
-      subtitle: 'Weekend Indulgence',
-      size: 'Small',
-      servings: '2-4 people',
-      price: 35,
-      originalPrice: 45,
-      image: dish3,
-      description: 'Luxurious brunch experience with artisanal pastries and gourmet breakfast items.',
-      features: [
-        '4 Brunch specialties',
-        'Fresh pastries',
-        'Artisanal coffee',
-        'Seasonal fruits',
-        'Homemade preserves',
-        'Weekend delivery'
-      ],
+   id: 'brunch',
+name: 'Brunch Box',
+subtitle: 'Wochenend-Genuss',
+size: 'Small',
+servings: '2-4 Personen',
+price: 35,
+originalPrice: 45,
+image: dish13,
+description: 'Ein luxuriöses Brunch-Erlebnis mit handwerklich hergestelltem Gebäck und Gourmet-Frühstücksartikeln.',
+features: [
+  '4 Brunch-Spezialitäten',
+  'Frisches Gebäck',
+  'Handwerklicher Kaffee',
+  'Saisonale Früchte',
+  'Hausgemachte Konfitüren',
+  'Wochenendlieferung'
+],
       popular: false,
       rating: 4.6,
       prepTime: '12 min',
       badges: ['Brunch', 'Weekend']
     },
     {
-      id: 'dessert',
-      name: 'Sweet Box',
-      subtitle: 'Dessert Collection',
-      size: 'Small',
-      servings: '4-8 people',
-      price: 30,
-      originalPrice: 40,
-      image: dish4,
-      description: 'Decadent dessert collection featuring handcrafted sweets and artisanal chocolates.',
-      features: [
-        '6 Dessert varieties',
-        'Handcrafted chocolates',
-        'Seasonal sweets',
-        'Elegant presentation',
-        'Gift wrapping option',
-        'Custom messages'
-      ],
+     id: 'dessert',
+name: 'Sweet Box',
+subtitle: 'Dessert-Kollektion',
+size: 'Small',
+servings: '4-8 Personen',
+price: 30,
+originalPrice: 40,
+image: dish14,
+description: 'Eine exquisite Dessert-Kollektion mit handgefertigten Süßspeisen und handwerklicher Schokolade.',
+features: [
+  '6 Dessert-Variationen',
+  'Handgefertigte Pralinen',
+  'Saisonale Süßspeisen',
+  'Elegante Präsentation',
+  'Geschenkverpackung optional',
+  'Persönliche Nachrichten'
+],
       popular: false,
       rating: 4.8,
       prepTime: '10 min',
       badges: ['Dessert', 'Gift']
     },
     {
-      id: 'corporate',
-      name: 'Business Box',
-      subtitle: 'Corporate Catering',
-      size: 'Large',
-      servings: '10-20 people',
-      price: 95,
-      originalPrice: 130,
-      image: dish1,
-      description: 'Professional catering solution for business meetings and corporate events.',
-      features: [
-        '10 Business-friendly dishes',
-        'Individual packaging',
-        'Dietary labels',
-        'Setup service',
-        'Professional presentation',
-        'Bulk discounts',
-        'Invoice options',
-        'Same-day delivery'
-      ],
-      popular: false,
-      rating: 4.9,
-      prepTime: '35 min',
-      badges: ['Corporate', 'Bulk']
-    },
-    {
-      id: 'celebration',
-      name: 'Celebration Box',
-      subtitle: 'Special Occasions',
-      size: 'Large',
-      servings: '8-12 people',
-      price: 75,
-      originalPrice: 100,
-      image: dish2,
-      description: 'Festive meal box perfect for birthdays, anniversaries, and special celebrations.',
-      features: [
-        '7 Celebration dishes',
-        'Festive presentation',
-        'Cake or dessert included',
-        'Decorative packaging',
-        'Special occasion card',
-        'Photo-worthy plating',
-        'Custom celebrations'
-      ],
+    id: 'corporate',
+name: 'Business Box',
+subtitle: 'Catering für Unternehmen',
+size: 'Large',
+servings: '10-20 Personen',
+price: 95,
+originalPrice: 130,
+image: dish15,
+description: 'Professionelle Catering-Lösung für Geschäftstreffen und Firmenveranstaltungen.',
+features: [
+  '10 geschäftsfreundliche Gerichte',
+  'Individuelle Verpackung',
+  'Angaben zu Ernährungsbedürfnissen',
+  'Aufbauservice',
+  'Professionelle Präsentation',
+  'Mengenrabatte',
+  'Rechnungsoptionen',
+  'Lieferung am selben Tag'
+],
+    popular: false,
+rating: 4.9,
+prepTime: '35 Min',
+badges: ['Für Unternehmen', 'Großbestellung']
+},
+{
+id: 'celebration',
+name: 'Celebration Box',
+subtitle: 'Für besondere Anlässe',
+size: 'Large',
+servings: '8-12 Personen',
+price: 75,
+originalPrice: 100,
+image: dish16,
+description: 'Festliche Essensbox, perfekt für Geburtstage, Jubiläen und besondere Feiern.',
+features: [
+'7 festliche Gerichte',
+'Festliche Präsentation',
+'Kuchen oder Dessert enthalten',
+'Dekorative Verpackung',
+'Karte für besondere Anlässe',
+'Ansprechend angerichtet',
+'Individuelle Feiern'
+],
       popular: false,
       rating: 4.9,
       prepTime: '28 min',
@@ -267,48 +276,48 @@ const MealBoxes = () => {
     {
       id: 'healthy',
       name: 'Wellness Box',
-      subtitle: 'Healthy Gourmet',
+      subtitle: 'Gesunde Gourmet-Küche',
       size: 'Medium',
-      servings: '3-5 people',
+      servings: '3-5 Personen',
       price: 42,
       originalPrice: 58,
-      image: dish3,
-      description: 'Nutritious gourmet meals designed for health-conscious food lovers.',
+      image: dish17,
+      description: 'Nahrhafte Gourmet-Mahlzeiten, speziell für gesundheitsbewusste Genießer konzipiert.',
       features: [
-        '5 Health-focused dishes',
-        'Calorie information',
-        'Superfood ingredients',
-        'Low-sodium options',
-        'Nutritionist approved',
-        'Fitness meal plans'
+        '5 Gerichte mit Fokus auf Gesundheit',
+        'Kalorienangaben',
+        'Superfood-Zutaten',
+        'Salzreduzierte Optionen',
+        'Von Ernährungswissenschaftlern empfohlen',
+        'Fitness-Speisepläne'
       ],
-      popular: false,
-      rating: 4.7,
-      prepTime: '20 min',
-      badges: ['Healthy', 'Low-Cal']
-    },
-    {
-      id: 'international',
-      name: 'World Box',
-      subtitle: 'Global Flavors',
-      size: 'Medium',
-      servings: '4-6 people',
-      price: 48,
-      originalPrice: 65,
-      image: dish4,
-      description: 'Culinary journey featuring authentic international cuisines and exotic flavors.',
-      features: [
-        '5 International dishes',
-        'Authentic recipes',
-        'Global ingredients',
-        'Cultural information',
-        'Spice level indicators',
-        'Monthly themes'
-      ],
-      popular: false,
-      rating: 4.8,
-      prepTime: '25 min',
-      badges: ['International', 'Exotic']
+    popular: false,
+rating: 4.7,
+prepTime: '20 Min',
+badges: ['Gesund', 'Kalorienarm']
+},
+{
+id: 'international',
+name: 'World Box',
+subtitle: 'Globale Geschmacksrichtungen',
+size: 'Medium',
+servings: '4-6 Personen',
+price: 48,
+originalPrice: 65,
+image: dish22,
+description: 'Eine kulinarische Reise mit authentischen internationalen Gerichten und exotischen Geschmacksrichtungen.',
+features: [
+  '5 internationale Gerichte',
+  'Authentische Rezepte',
+  'Globale Zutaten',
+  'Kulturelle Informationen',
+  'Angaben zum Schärfegrad',
+  'Monatliche Themen'
+],
+popular: false,
+rating: 4.8,
+prepTime: '25 Min',
+badges: ['International', 'Exotisch']
     }
   ];
 
@@ -606,20 +615,7 @@ const MealBoxes = () => {
               erstellen, die auf Ihre Ernährungspräferenzen und Veranstaltungsanforderungen zugeschnitten sind.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button 
-                size="lg"
-                variant="outline"
-                className="border-primary/20 hover:bg-primary/5 transition-luxury font-medium"
-              >
-                Individuelle Bestellungen
-              </Button>
-              <Button 
-                size="lg"
-                variant="outline"
-                className="border-primary/20 hover:bg-primary/5 transition-luxury font-medium"
-              >
-                Diätoptionen
-              </Button>
+             
             </div>
           </motion.div>
         </div>
